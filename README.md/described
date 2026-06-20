@@ -1,0 +1,31 @@
+🧮 JS Calculator
+A clean, responsive calculator built using HTML, CSS, and vanilla JavaScript.used (Goggle Fonts for its styling and font family poppins) No frameworks, no libraries — just core JS concepts used the right way to create a smooth and reliable calculating experience.
+📸 Preview
+A simple dark-themed calculator with a glowing keypad, smooth button feedback, and an easy-to-read display.
+✨ Features
+➕ Basic arithmetic operations: addition, subtraction, multiplication, division
+🔢 Percentage (%) calculation
+🧹 AC (All Clear) and DEL (Delete last character) functionality
+💯 Double zero (00) key for faster number entry
+🟠 Instant result calculation on =
+🖥️ Live display that updates as you type
+📱 Fully responsive layout — works on desktop and mobile
+⚡ Built with plain JavaScript — no external dependencies
+🛠️ Tech Stack
+Technology
+Purpose
+HTML5
+Structure of the calculator
+CSS3
+Styling, layout, glow effects, responsiveness
+JavaScript (ES6)
+Logic, event handling, calculations
+🧠 Core JS Concepts Used
+This project is a great example of fundamental JavaScript in action:
+DOM Manipulation – selecting and updating elements using document.querySelector / getElementById
+Event Listeners – handling button clicks with addEventListener
+Template Literals – building dynamic display strings
+eval() / Custom Expression Parsing – evaluating mathematical expressions entered by the user
+Conditional Logic – handling operators, decimals, and edge cases (like multiple decimals or leading zeros)
+String Manipulation – appending and deleting characters from the input string
+Functions – modular code for clear, reusable, and clean (DRY) logic
